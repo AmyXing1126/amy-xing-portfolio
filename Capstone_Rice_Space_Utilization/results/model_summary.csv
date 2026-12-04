@@ -1,0 +1,4 @@
+Model,Departments flagged,Share of 36,Also flagged by both other models
+kNN,8,22%,2
+Isolation Forest,5,14%,2
+DBSCAN,4,11%,2
